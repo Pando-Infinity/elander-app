@@ -41,7 +41,7 @@ const mwaState = (): { chain: MwaChain; registered: boolean } => {
   const w = window as typeof window & {
     __elanderMwa?: { chain: MwaChain; registered: boolean };
   };
-  return (w.__elanderMwa ??= { chain: "solana:devnet", registered: false });
+  return (w.__elanderMwa ??= { chain: "solana:mainnet", registered: false });
 };
 
 /**

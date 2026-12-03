@@ -16,7 +16,7 @@ export interface NetworkState {
 }
 
 const init = {
-  activeEndpoint: "devnet",
+  activeEndpoint: "mainnet",
   savedCustomRpcs: [] as string[],
 };
 
